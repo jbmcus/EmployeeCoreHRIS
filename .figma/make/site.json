@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Manage applicants, employee records, leave approvals, onboarding, attendance sync, and audit trails in one HRIS for HR teams, managers, and employees.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
